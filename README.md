@@ -35,9 +35,6 @@
 
 1. Download **`JournalPress-Studio-Setup.exe`** from the [Releases page](https://github.com/mhdikhsan62-lgtm/journalpress-studio/releases).
 2. Double-click the installer, select **English** or **Bahasa Indonesia**, choose your install folder, and click **Next** until finished.
-3. Open **JournalPress Studio** from the Desktop shortcut — start immediately on the **FREE** plan or activate your **PRO License Key** (`JP-XXXX-XXXX-XXXX-XXXX`) inside the app.
-4. **Upgrading from an older version:** Run the new installer into the same folder — your existing database (`prisma\dev.db`), storage assets, and active PRO license are automatically preserved.
-
 ---
 
 
