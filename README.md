@@ -31,28 +31,6 @@
 
 ---
 
-## FREE vs PRO Plans
-
-| Feature | FREE | PRO |
-| :--- | :---: | :---: |
-| Single Article PDF Export *(clean, zero watermark)* | ✅ | ✅ |
-| Journal Profiles & Active Issues | 1 Journal · 1 Issue | Unlimited |
-| Monthly `.docx` Manuscript Imports | 5 articles / month | Unlimited |
-| Fast Offline Proofreading | ✅ | ✅ |
-| Full Issue PDF (Cover + Auto Table of Contents) | — | ✅ |
-| OJS 3.3 / 3.4 Native XML & Issue ZIP Bundle | — | ✅ |
-| Batch Auto-Repagination | — | ✅ |
-| Save / Export / Import Custom Templates (`.jpt` / `.zip`) | — | ✅ |
-| Secondary Logo (SINTA/Badge) & Custom Headers/Footers | — | ✅ |
-| AI Proofreading (BYOK Gemini/Groq) & Audit Report PDF | — | ✅ |
-| 1-Click Full Backup & Restore (`.zip`) | — | ✅ |
-
-**PRO Pricing:**
-- **Indonesia (QRIS):** `Rp 49.000 / bulan` or `Rp 299.000 / tahun` *(Save 49%)*
-- **International (Skrill):** `$9 / month` or `$59 / year` *(Save 45%)*
-
----
-
 ## Installation & Upgrade Guide / Cara Instalasi
 
 1. Download **`JournalPress-Studio-Setup.exe`** from the [Releases page](https://github.com/mhdikhsan62-lgtm/journalpress-studio/releases).
