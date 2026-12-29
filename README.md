@@ -9,7 +9,7 @@
 
 ## Download Installer (Windows 10 / 11 — 64-bit)
 
-👉 **[Download `JournalPress-Studio-Setup.exe` (v1.2.0) — Releases Page](https://github.com/mhdikhsan62-lqtm/journalpress-studio/releases/latest)**
+👉 **[Download `JournalPress-Studio-Setup.exe` (v1.2.0) — Releases Page](https://github.com/mhdikhsan62-lqtm/journalpress-studio/releases)**
 
 > **100% Standalone Desktop App:** Includes built-in Electron runtime, Pandoc, and Typst. No external dependencies or Administrator privileges required.
 
