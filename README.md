@@ -40,11 +40,5 @@
 
 ---
 
-## License Activation & Support
-
-- **WhatsApp (Technical Support):** [+62 812-6791-6655](https://wa.me/6281267916655)
-- **Email:** `mhdikhsan62@gmail.com`
-
----
 
 *© 2026 JournalPress Studio. All rights reserved. Proprietary software — unauthorized redistribution, reverse engineering, or license bypassing is strictly prohibited.*
