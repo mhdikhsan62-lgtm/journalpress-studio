@@ -24,7 +24,7 @@
 - **Visual Block Editor & Real-Time Live Preview** — Edit headings, paragraphs, visual spreadsheet-style tables, figures, equations, and bibliography styles (APA 7th, IEEE, Vancouver, Harvard) with clickable `[1]` in-text PDF citations.
 - **Drag-and-Drop Template Studio (`.jpt` / `.zip`)** — Built-in 1-Column (Elsevier/International) and 2-Column (SINTA/IEEE) layouts, plus Primary & Secondary Logo (SINTA/Accreditation Badge), custom copyright, odd/even running headers & footers, and automatic section numbering (`I.`, `2.1.`, `1.1.`).
 - **Continuous Issue Pagination** — Reorder articles via drag-and-drop and automatically synchronize page numbers across an entire journal issue.
-- **OJS 3.3 / 3.4 Production Ready** — Export **Full Issue PDF** (Cover + Automatic Table of Contents + all articles), **PKP OJS Native XML** (metadata + embedded Base64 PDF galleys), **Issue ZIP Bundle**, and clean **Author Word Templates (`.docx`)**.
+- **OJS Production Ready** — Export **Full Issue PDF** (Cover + Automatic Table of Contents + all articles), **PKP OJS Native XML** (metadata + embedded Base64 PDF galleys), **Issue ZIP Bundle**, and clean **Author Word Templates (`.docx`)**.
 - **Hybrid Proofreading Co-Pilot** — Fast offline academic checker (citation spacing, bibliography integrity, figures/tables, metadata) + optional BYOK AI proofreading (Google Gemini / Groq) with official **Proofreading Audit Report PDF**.
 - **Bilingual UI (`EN | ID`) & Installer** — Switch seamlessly between English and Bahasa Indonesia inside the app and during setup.
 - **1-Click Data Backup & Restore (`.zip`)** — Back up and migrate your entire SQLite database, logos, covers, manuscripts, PDFs, and custom templates safely to another PC.
