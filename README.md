@@ -42,8 +42,7 @@
 
 ## License Activation & Support
 
-- **WhatsApp (Orders & PRO Activation):** [+62 812-6791-6655](https://wa.me/6281267916655)
-- **WhatsApp (Technical Support):** [+62 822-8810-9600](https://wa.me/6282288109600)
+- **WhatsApp (Technical Support):** [+62 812-6791-6655](https://wa.me/6281267916655)
 - **Email:** `mhdikhsan62@gmail.com`
 
 ---
